@@ -10,22 +10,22 @@ This flow makes an email draft that can be sent from OTE@unbc.ca. It customizes 
 
 ## Trigger
 Will trigger if either point is true:
-- `Internal Status` is `Completed` **AND** `Automation Status` is `Calculated` **OR** `Backlog`
+- `Internal Status` is `Accepted` **AND** `Automation Status` is `Calculated` **OR** `Backlog`
 - `Internal Status` is `Rejected` **AND** `Automation Status` is **NOT** `Drafted`
   - (drafted check is to avoid a circular loop)
 
 
 ## Logic
-- Depending on the internal status, there will be a different email body and subject line. The flow will check for either `Completed`, `Backlog` or `Rejected` and use the body and subject associated with that.  
+- Depending on the internal status, there will be a different email body and subject line. The flow will check for either `Accepted`, `Backlog` or `Rejected` and use the body and subject associated with that.  
 
 
 - There should only be three responses possible so if any other internal status is triggered it will throw an error.  
 
-- Since there are slight changes depending on the amount paid, bonus amount and if they have an auto-deposit or not, there are multiple different checks for the `Completed` email type.  
+- Since there are slight changes depending on the amount paid, bonus amount and if they have an auto-deposit or not, there are multiple different checks for the `Accepted` email type.  
 
 ## Output
 - `Automation Status` is changed to `Drafted`
-- Email draft is created in OTE@unbc.ca using three different templates and additional checks for completed.
+- Email draft is created in OTE@unbc.ca using three different templates and additional checks for Accepted.
   
 
 
@@ -34,7 +34,7 @@ Thank you for submitting the article "`Title`" we appreciate your contribution t
 ### Rejected:
 Thank you for sharing your article, "`Title`" we truly appreciate the time and effort you put into it. While we enjoyed reading your work, we’ve decided not to move forward with it for [reasons].
 We’re grateful for your contribution to the student newspaper and we hope you’ll consider submitting again in the future. Please don’t hesitate to reach out if you have other ideas to share.
-### Completed:
+### Accepted:
 We hope this message finds you well! Thank you for your contribution to our student newspaper with your article, "`Title`" (Volume `Volume Number`, Issue `Issue Number`).
 
 #### Conditional Blocks:

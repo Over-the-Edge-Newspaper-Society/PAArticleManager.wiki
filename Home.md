@@ -57,10 +57,10 @@ flowchart TD
   - Shorthand for Over the Edge
 - Internal Status
   - A SharePoint column that is changed by the reviewer to move the article throughout the automation process
-    - Should be moved from `Draft` -> `Reviewed` -> `Backlog` / `Completed` / `Rejected`
+    - Should be moved from `Draft` -> `Reviewed` -> `Backlog` / `Accepted` / `Rejected`
 - Automation Status
   - A SharePoint column that is changed by the Power Automate flows and should not be changed
-    - Should move from `Processing` -> `Not Started` -> `Drafted`
+    - Should move from `Processing` -> `Pending Review` -> `Drafted`
 
 
 ## Maintenance Notes

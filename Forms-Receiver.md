@@ -36,11 +36,11 @@ This takes responses from the Microsoft form and translates it into a SharePoint
 The main portion of the flow is captured in the Try block, this is to check if anything within the block has failed. If something were to fail the flow will send an error email to OTE@unbc.ca.  
 
 
-The SharePoint list is set to filter out `Processing` items so it is not possible to work on unfinished items but, if it was to crash, the item would be stuck invisible in an unfinished state. Because of this, no matter the outcome in the try block the flow will update the item to `Not Started`.
+The SharePoint list is set to filter out `Processing` items so it is not possible to work on unfinished items but, if it was to crash, the item would be stuck invisible in an unfinished state. Because of this, no matter the outcome in the try block the flow will update the item to `Pending Review`.
 
 ## Output
 - Item is added on `Submissions Tracker` with parsed information
-- `Automation Status` is changed to `Not Started`
+- `Automation Status` is changed to `Pending Review`
 
 ## Notes
 - For the `Article Tier` and `Multimedia Types` these are **pulled directly** from the submission and **need to be reviewed** as these are **guesses done by the submitter**. This is especially important for the article tier as that directly affects the cost of the article.  

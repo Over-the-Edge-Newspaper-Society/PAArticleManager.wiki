@@ -9,7 +9,7 @@ This determines the total cost and bonus amount for the article depending on the
 ## Trigger
 Will trigger when all is true: 
 - `Internal Status` is `Reviewed`
-- `Automation Status` is `Not Started`
+- `Automation Status` is `Pending Review`
 
 
 ## Logic
