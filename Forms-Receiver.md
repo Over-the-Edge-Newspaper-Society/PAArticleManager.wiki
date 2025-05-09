@@ -23,8 +23,8 @@ This takes responses from the Microsoft form and translates it into a SharePoint
 
 - Although the upload loop supports multiple files, only one word document is expected for each article. The article will be placed along with a main template for the editor to make changes to the document without changing the original.    
 
-- The article will saved under:  
-  - *Content > Content > [Senders Name] > [Article Name]*
+- The article will saved for the sender under:  
+  - *Content > Content > [FirstName LastName] > [Article Name]*
 
 - Each photo needs to be accompanied by a filled out caption text file (required by newspaper printer).
 
@@ -52,3 +52,4 @@ The SharePoint list is set to filter out `Processing` items so it is not possibl
 
 - The item creation was put at the lowest possible point it can be created with the most amount of information that can be given. This is to avoid the item being partially created and then failing leaving a half finished item in the list.  
 
+- When creating the captions the flow assumes the author of the photo is the submitter but **this can be wrong** (AI Images, historical artwork, ect.).

@@ -15,7 +15,6 @@ The OTE workflow consists of interconnected Microsoft Power Automate flows desig
 4. The last flow drafts an email, telling the sender if their work is accepted, rejected or backlogged.
 5. Lastly, the reviewer makes edits to the draft and sends it to the article sender.
 
-
 ## Glossary
 - OTE
   - Shorthand for Over the Edge
