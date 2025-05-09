@@ -15,6 +15,43 @@ The OTE workflow consists of interconnected Microsoft Power Automate flows desig
 4. The last flow drafts an email, telling the sender if their work is accepted, rejected or backlogged.
 5. Lastly, the reviewer makes edits to the draft and sends it to the article sender.
 
+## Diagram 
+```mermaid
+flowchart TD
+
+    %% External Trigger
+    A([Article submitter via Form]) 
+
+    %% Automation Block
+    subgraph Automation
+        B[Parse Data into SharePoint]
+        C[Calculate Payment]
+        J[Draft Email to Submitter]
+    end
+
+    %% Reviewer Block
+    subgraph Reviewer
+        D[Review Article & Assign Article Tier and Bonuses]
+        E[Status: Reviewed]
+        F{Decide Final Status}
+        G[Status: Backlog]
+        H[Status: Accept]
+        I[Status: Reject]
+        K[Edit & Send Email]
+    end
+
+    %% Flow
+    A --> B --> D --> E --> C
+    C --> F
+    F --> G
+    F --> H
+    F --> I
+    G --> J
+    H --> J
+    I --> J
+    J --> K
+```
+
 ## Glossary
 - OTE
   - Shorthand for Over the Edge
