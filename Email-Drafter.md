@@ -1,15 +1,9 @@
-# OTE Email Draft
-William Ramsay  
-Over The Edge  
-2025-05-06
-
-
 ## Overview
 This flow makes an email draft that can be sent from OTE@unbc.ca. It customizes the email body and subject depending on the internal status, role, and bonus value.
 
 
 ## Trigger
-Will trigger if either point is true:
+The flow runs only **if either** of the following statements are true:
 - `Internal Status` is `Accepted` **AND** `Automation Status` is `Calculated` **OR** `Backlog`
 - `Internal Status` is `Rejected` **AND** `Automation Status` is **NOT** `Drafted`
   - (drafted check is to avoid a circular loop)
@@ -58,4 +52,4 @@ Since auto-deposit is not enabled, you’ll receive an e-transfer prompt asking,
 The resulting email is a **draft** and should **not be automatically sent without review**. This is especially true in the rejected email, as in the draft there is a reasons section that needs to be filled out to give a proper response to the sender. Additionally, there may be differences or changes that the flow does not account for or that happened after internal status was changed.  
 
 
-Since **non students cannot be remunerated** for an article, any sender who chooses staff or organization will not receive payment.
+Since **non students cannot be remunerated** for an article, any sender who chooses staff or organization will not receive payment. The email drafter will add a note at the end of the email discussing this.
