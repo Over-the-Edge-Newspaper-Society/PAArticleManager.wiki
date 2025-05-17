@@ -14,6 +14,9 @@ The flow runs only **if all** of the following is true:
 
 - The flow checks to see if the multimedia is either a QR Code or graphic or photo. This is to avoid new multimedia that cannot be in print from being included (video).
 
+## Error Handling 
+
+- The main portion of the flow is captured in the Try block, this is to check if anything within the block has failed. If something were to fail the flow will send an error email to [OTE@unbc.ca](mailto:OTE@unbc.ca).
 
 ## Outputs
 
