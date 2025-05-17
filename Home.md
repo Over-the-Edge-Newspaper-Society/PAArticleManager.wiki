@@ -1,8 +1,3 @@
-# Over The Edge - Flows
-William Ramsay  
-Over The Edge  
-2025-05-06
-
 ## Overview
 The OTE workflow consists of interconnected Microsoft Power Automate flows designed to process article submissions. It receives input from a Microsoft Form, stores data in SharePoint, and automates documentation, cost calculation, and response email drafting.  
 
@@ -21,35 +16,40 @@ flowchart TD
 
     %% External Trigger
     A([Article submitter via Form]) 
-
     %% Automation Block
     subgraph Automation
         B[Parse Data into SharePoint]
         C[Calculate Payment]
         J[Draft Email to Submitter]
+        L[Copy Finished Main.docx and Multimedia to *Newspaper Articles*]
     end
 
     %% Reviewer Block
     subgraph Reviewer
-        D[Review Article & Assign Article Tier and Bonuses]
-        E[Status: Reviewed]
+        D[[Review Article & Assign Article Tier and Bonuses]]
+        E[[Set Status: Reviewed]]
         F{Decide Final Status}
-        G[Status: Backlog]
-        H[Status: Accept]
-        I[Status: Reject]
-        K[Edit & Send Email]
+        G[[Set Status: Backlog]]
+        H[[Set Status: Accept]]
+        I[[Set Status: Reject]]
+        K[[Edit & Send Email]]
+        
+        N[[Ensure Volume/Issue are filled, finalize Main.docx and photo captions]]
     end
 
     %% Flow
     A --> B --> D --> E --> C
     C --> F
     F --> G
-    F --> H
     F --> I
+    F --> N
+    N --> H
     G --> J
     H --> J
     I --> J
     J --> K
+    H ---> L
+
 ```
 
 ## Glossary
@@ -60,7 +60,7 @@ flowchart TD
     - Should be moved from `Draft` -> `Reviewed` -> `Backlog` / `Accepted` / `Rejected`
 - Automation Status
   - A SharePoint column that is changed by the Power Automate flows and should not be changed
-    - Should move from `Processing` -> `Pending Review` -> `Drafted`
+    - Should move from `Processing` -> `Pending Review` -> `Calculated` -> `Drafted` -> `Filed for Publication`
 
 
 ## Maintenance Notes
