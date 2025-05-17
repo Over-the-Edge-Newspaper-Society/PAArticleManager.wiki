@@ -1,14 +1,9 @@
-# OTE Forms Receiver
-William Ramsay  
-Over The Edge  
-2025-05-06
-
-
 ## Overview
 This takes responses from the Microsoft form and translates it into a SharePoint task item on the `Submissions Tracker`. 
 
 ## Trigger
-- whenever a response is submitted from the `OTE Contributor Submission Form`
+Flow runs whenever:
+- Response is submitted from the `OTE Contributor Submission Form`
 
 
 ## Logic
