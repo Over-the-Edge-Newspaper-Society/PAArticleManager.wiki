@@ -44,10 +44,6 @@ The e-transfer will be processed shortly.
 ##### Staff/Organization/Faculty Notification:
 We are pleased to inform you that the submission has been accepted. However, since you are affiliated with organization/staff/faculty, we cannot offer remuneration for this contribution. We hope you continue to submit articles to us in the future!
 
-##### Auto-Deposit Notification:
-Since auto-deposit is not enabled, you’ll receive an e-transfer prompt asking, 'What is the organization?' with the correct answer being 'overtheedge'.
-
-
 ## Notes
 The resulting email is a **draft** and should **not be automatically sent without review**. This is especially true in the rejected email, as in the draft there is a reasons section that needs to be filled out to give a proper response to the sender. Additionally, there may be differences or changes that the flow does not account for or that happened after internal status was changed.  
 

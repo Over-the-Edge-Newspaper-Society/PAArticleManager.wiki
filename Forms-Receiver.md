@@ -40,7 +40,7 @@ The SharePoint list is set to filter out `Processing` items so it is not possibl
 ## Notes
 - For the `Article Tier` and `Multimedia Types` these are **pulled directly** from the submission and **need to be reviewed** as these are **guesses done by the submitter**. This is especially important for the article tier as that directly affects the cost of the article.  
 
-- Considerations were made for putting submitted notes into the `messages` section rather than the `Notes` section. This led to the flow constantly emailing whenever a message was added. To avoid this the note submitted by sender is put into the `Notes` section. 
+- Considerations were made for putting submitted notes into the `messages` section rather than the `Notes` section. This led to the flow constantly emailing whenever a message was added. To avoid this the note submitted by sender is put into the `Notes` section. Also the inability to spoof accounts, made not a viable option as this would result in it being tied to one account, and at the time of implementation service accounts are not a viable option.
 
 
 - The article name was reduced to 15 characters for the article name folder directory. This is to avoid path length issues.

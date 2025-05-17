@@ -15,7 +15,8 @@ The OTE workflow consists of interconnected Microsoft Power Automate flows desig
 flowchart TD
 
     %% External Trigger
-    A([Article submitter via Form]) 
+    A([Article submitted via Form]) 
+
     %% Automation Block
     subgraph Automation
         B[Parse Data into SharePoint]
