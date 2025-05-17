@@ -1,13 +1,8 @@
-# OTE Payment and Bonus Calculator
-William Ramsay  
-Over The Edge  
-2025-05-06
-
 ## Overview
 This determines the total cost and bonus amount for the article depending on the `Article Tier` and `Bonuses`. 
 
 ## Trigger
-Will trigger when all is true: 
+The flow runs only **if all** of the following is true:
 - `Internal Status` is `Reviewed`
 - `Automation Status` is `Pending Review`
 
